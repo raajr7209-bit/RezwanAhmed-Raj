@@ -1,0 +1,5 @@
+# Vercel Ignore file
+server.ps1
+.vscode/
+.idea/
+*.log
