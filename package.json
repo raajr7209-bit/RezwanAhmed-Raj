@@ -1,0 +1,19 @@
+{
+  "name": "rezwan-ahmed-raj-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website with smooth scroll animation for Rezwan Ahmed Raj",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Build complete'",
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "smooth-scroll",
+    "canvas-animation",
+    "rezwan-ahmed-raj"
+  ],
+  "author": "Rezwan Ahmed Raj",
+  "license": "MIT"
+}
